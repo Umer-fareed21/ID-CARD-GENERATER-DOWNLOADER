@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID CARD GENERATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>ID CARD GENERATOR</h1>
+
+    <form>
+        <label>
+            Full Name
+            <input type="text" name="fullname" placeholder="Enter your name">
+        </label>
+
+        <label>
+            Father Name
+            <input type="text" name="fathername" placeholder="Enter your father name">
+        </label>
+
+        <label>
+            Phone Number
+            <input type="text" name="number" placeholder="Enter phone number">
+        </label>
+
+        <label>
+            Address
+            <input type="text" name="address" placeholder="Enter address">
+        </label>
+
+        <label>
+            CNIC
+            <input type="text" name="cnic" placeholder="Enter CNIC">
+        </label>
+
+        <label>
+            Course
+            <select id="course">
+                <option>WMA Saylani Mass IT Training</option>
+                <option>Saylani Motorcycle Repairing</option>
+                <option>Saylani Mobile Repairing</option>
+                <option>Saylani Solar System</option>
+            </select>
+        </label>
+
+        <button type="button" onclick="generateCard()">Generate ID Card</button>
+    </form>
+
+    <div id="card-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
